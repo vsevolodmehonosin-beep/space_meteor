@@ -1,0 +1,12 @@
+body{
+    background-color: black;
+}
+
+.game_field{
+    display: flex;
+    justify-content: center;
+}
+
+.white{
+    color: white;
+}
